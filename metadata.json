@@ -1,0 +1,6 @@
+{
+  "name": "BHT AgroSmart",
+  "description": "Premium commercial agritech irrigation solutions for modern farming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

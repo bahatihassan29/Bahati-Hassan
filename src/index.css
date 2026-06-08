@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40Hz,100..1000;1,9..40Hz,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", sans-serif;
+
+  /* Premium Sleek Interface Palette Mapped to App Variables */
+  --color-brand-green: #047857;       /* emerald-700 */
+  --color-brand-green-mid: #059669;   /* emerald-600 */
+  --color-brand-green-light: #ecfdf5; /* emerald-50 */
+  --color-brand-amber: #10b981;       /* emerald-500 */
+  --color-brand-amber-light: #d1fae5; /* emerald-100 */
+  --color-brand-earth: #0f172a;       /* slate-900 */
+  --color-brand-cream: #f8fafc;       /* slate-50 (Pure Sleek Background) */
+  --color-brand-dark: #022c22;        /* emerald-950 (Rich Sleek Core) */
+  --color-brand-text: #0f172a;        /* slate-900 (High Contract Dark Slate) */
+  --color-brand-muted: #475569;       /* slate-600 (Muted Slate) */
+}
